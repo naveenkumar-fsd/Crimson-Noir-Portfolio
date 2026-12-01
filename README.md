@@ -1,57 +1,214 @@
-# NAVEEN — Crimson Noir portfolio
+# 🔴 NAVEENKUMAR M — Crimson Noir Portfolio
 
-Cinematic developer portfolio. **React 19 + TypeScript + Vite 7 + Tailwind CSS v4**, animated with **GSAP (+ ScrollTrigger)** and **Motion**, with a lazy-loaded **React Three Fiber** hero. Vercel-compatible (static build, no server).
+### Crafting Digital Experiences
 
-## Run it
+A cinematic, interactive developer portfolio built to showcase my projects, technical skills, development journey, and creative approach to web development.
+
+Designed with a bold **Crimson Noir** visual identity, this portfolio combines modern frontend technologies, immersive 3D elements, smooth animations, and responsive design.
+
+---
+
+## ✦ About the Project
+
+Crimson Noir is my personal developer portfolio, designed to create a memorable experience beyond a traditional portfolio website.
+
+The visual direction is inspired by cinematic interfaces, dark aesthetics, crimson accents, and immersive digital environments.
+
+Every section is designed to communicate my development journey and showcase my work through a consistent visual experience.
+
+## 🚀 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 19 | Component-based UI development |
+| TypeScript | Type-safe development |
+| Vite 7 | Development server and build tool |
+| Tailwind CSS v4 | Styling and responsive layouts |
+| GSAP | Advanced animations and transitions |
+| GSAP ScrollTrigger | Scroll-based animations |
+| Three.js | 3D graphics |
+| React Three Fiber | Three.js integration with React |
+| Drei | 3D helpers and utilities |
+| Motion | UI animations |
+| Lucide React | Icons |
+
+## 🎨 Design System
+
+**Theme:** Crimson Noir
+
+| Color | Hex |
+|---|---|
+| Noir Black | `#090909` |
+| Crimson Red | `#D10A2C` |
+| Bone White | `#F2EEE8` |
+| Graphite | `#292929` |
+| Muted Gray | `#A3A3A3` |
+| Deep Crimson | `#850019` |
+
+**Typography**
+- Barlow Condensed — Display headings
+- Inter — Body text
+- IBM Plex Mono — Technical labels
+
+## ✨ Key Features
+
+### 01. Cinematic Introduction
+- Custom animated intro experience.
+- GSAP-powered timeline.
+- Skip and replay controls.
+- Optional sound experience.
+- Reduced-motion support.
+
+### 02. Interactive 3D Hero
+- Immersive 3D workspace environment.
+- React Three Fiber and Three.js.
+- Lazy-loaded 3D experience.
+- Lightweight fallback for mobile devices.
+
+### 03. About Section
+- Personal introduction and developer profile.
+- Custom NK branding.
+- Dynamic information counters.
+
+### 04. Interactive Skills
+- Rotating CSS 3D skills cylinder.
+- Technical and professional skills.
+- Custom skill icons.
+
+### 05. Project Showcase
+- Dedicated project presentation.
+- Four custom project environments.
+- Technology and project information.
+
+### 06. Development Journey
+- Education and learning journey.
+- Development milestones.
+- Custom visual timeline.
+
+### 07. Contact Portal
+- Email-based contact interaction.
+- Mailto integration.
+- Copy email functionality.
+- Custom success and error notifications.
+
+### 08. Custom Footer
+- NK monogram branding.
+- Navigation shortcuts.
+- Back-to-top interaction.
+
+## 📁 Project Structure
+
+```text
+Crimson-Noir-Portfolio/
+│
+├── public/
+│   ├── assets/
+│   ├── audio/
+│   └── favicon.svg
+│
+├── src/
+│   ├── components/
+│   │   ├── brand/
+│   │   └── intro/
+│   │
+│   ├── data/
+│   │   └── portfolio.ts
+│   │
+│   ├── hooks/
+│   ├── lib/
+│   ├── sections/
+│   │   ├── hero/
+│   │   ├── journey/
+│   │   ├── projects/
+│   │   └── skills/
+│   │
+│   ├── types/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── tools/
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
+
+## ⚙️ Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/naveenkumar-fsd/Crimson-Noir-Portfolio.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Crimson-Noir-Portfolio
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173  (dev mode shows dashed "ADD ·" markers where content is missing)
-npm run build      # type-check + production build into dist/
-npm run preview    # serve the production build
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal (usually `http://localhost:5173`).
+
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+### 6. Preview production build
+
+```bash
+npm run preview
+```
+
+### 7. Run ESLint
+
+```bash
 npm run lint
 ```
 
-QA shortcut: `?intro=full | short | reduced | none` forces an intro mode (e.g. `http://localhost:5173/?intro=none`).
+## ⚡ Performance & Accessibility
 
-## Where things live
+- Lazy-loaded 3D hero experience.
+- Lightweight SVG fallback for mobile devices.
+- Reduced-motion support.
+- WebGL animation pauses when the hero is outside the viewport.
+- Sound is muted by default.
+- Self-hosted typography.
+- Responsive layouts for different screen sizes.
 
-| Path | What |
-|---|---|
-| `src/data/portfolio.ts` | **All content.** Empty `""` / `[]` fields are hidden on the live site. |
-| `src/types/portfolio.ts` | Shapes for that content |
-| `src/components/brand/NKMark.tsx` | Custom NK monogram (SVG): metallic, flat and favicon variants |
-| `src/components/intro/` | 10-second cinematic intro (GSAP timeline, SVG/CSS), skip / replay / sound |
-| `src/lib/audio.ts` | Audio engine: muted by default, fades, no overlap, stops on skip |
-| `src/sections/` | Hero (3D workspace), About, Skills (3D cylinder), Projects, Journey, Contact |
-| `src/sections/projects/ProjectEnv.tsx` | Four project environments (lightweight SVG) |
-| `public/audio/intro-*.mp3` | Six **original, synthesised** intro sounds (`tools/generate-intro-audio.py` regenerates them) |
-| `public/favicon.svg` | NK favicon |
+## 🧑‍💻 Developer
 
-## Design system
+**Naveenkumar M**  
+Full Stack Developer
 
-Noir `#090909` · Crimson `#D10A2C` · Bone `#F2EEE8` · Graphite `#292929` · Muted `#A3A3A3` · Deep `#850019`.
-Barlow Condensed (display), Inter (body), IBM Plex Mono (labels) — self-hosted via `@fontsource`, no third-party requests.
-Tokens are in `@theme` at the top of `src/index.css`.
+📍 Chennai, India
 
-## Behaviour notes
+- GitHub: [@naveenkumar-fsd](https://github.com/naveenkumar-fsd)
 
-- **Intro:** first visit = full ~10 s; same session / reload = skipped; returning visitor = ~4.5 s cut; reduced-motion = skipped. Skip and Replay are always available. It never blocks the site.
-- **Sound:** muted by default; only starts after you press *Sound on*. Skip stops everything.
-- **Performance:** one WebGL canvas (Hero, desktop only, paused off-screen, lazy chunk). Phones and reduced-motion get an SVG hero. Skills cylinder is CSS 3D; project/journey/contact visuals are SVG.
-- **Honesty rules:** no invented metrics, links, dates or features. Counters on About are computed from the data arrays. The Contact section has no fake form: it uses `mailto:` + copy-email.
+---
 
-## Still needed from you (nothing below is invented — each is hidden or shown as "not set" until you add it)
+### Built with creativity, code & curiosity.
 
-1. `email`, `socialLinks.github`, `socialLinks.linkedin` in `src/data/portfolio.ts`
-2. For each project: `description`, `technologies`, `features`, `contribution`, `githubUrl`, `liveUrl`; then delete `confirm: true`
-3. Portrait → `public/assets/about/portrait.jpg` (the About photo slot swaps automatically)
-4. Resume → `public/resume.pdf`
-5. Optional: internship details / dates (`period`) in `journey`, an `og:image` in `index.html`
-6. Optional: a real GLB of the CHRONOS watch to replace its SVG environment
-
-## Deploy (Vercel)
-
-Framework preset **Vite**, build `npm run build`, output `dist`. Not deployed by this project; do it when you are ready.
-
-See `CRIMSON_NOIR_PROGRESS.md` for the build log and test report.
+**CRIMSON NOIR — A DEVELOPER PORTFOLIO**
